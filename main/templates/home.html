@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Home Page</title>
+  </head>
+  <body>
+    {% for person in persons %}
+    <h2>{{ person.full_name }}</h2>
+    <img src="{{ person.photo.url }}" width="200" />
+    <p>{{ person.university_id }}</p>
+    {% endfor %}
+  </body>
+</html>
